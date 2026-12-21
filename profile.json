@@ -1,0 +1,121 @@
+{
+  "username": "gauravbhoi-design",
+  "name": "Gaurav Bhoi",
+  "accent": "#22d3ee",
+  "tagline": "AI Engineer · building agentic systems",
+  "roles": [
+    "AI Engineer",
+    "building agentic systems"
+  ],
+  "chips": [
+    "@gauravbhoi-design"
+  ],
+  "headlines": [
+    "I build agentic AI systems."
+  ],
+  "about": "AI Engineer building agentic systems.",
+  "stack": [
+    {
+      "name": "Python",
+      "mark": "Py",
+      "color": "#3776AB",
+      "ink": "#ffffff"
+    },
+    {
+      "name": "TypeScript",
+      "mark": "TS",
+      "color": "#3178C6",
+      "ink": "#ffffff"
+    },
+    {
+      "name": "React",
+      "mark": "Re",
+      "color": "#61DAFB",
+      "ink": "#06202b"
+    },
+    {
+      "name": "Next.js",
+      "mark": "N",
+      "color": "#f8fafc",
+      "ink": "#0b1026"
+    },
+    {
+      "name": "Docker",
+      "mark": "Dk",
+      "color": "#2496ED",
+      "ink": "#ffffff"
+    },
+    {
+      "name": "AWS",
+      "mark": "aws",
+      "color": "#FF9900",
+      "ink": "#1a1200"
+    },
+    {
+      "name": "MongoDB",
+      "mark": "Mg",
+      "color": "#47A248",
+      "ink": "#ffffff"
+    },
+    {
+      "name": "PostgreSQL",
+      "mark": "Pg",
+      "color": "#4169E1",
+      "ink": "#ffffff"
+    }
+  ],
+  "focus": {
+    "title": "Agentic AI systems",
+    "points": [
+      "LangGraph agents with tool calling",
+      "Live agent traces in the UI",
+      "FastAPI backends, Next.js frontends"
+    ]
+  },
+  "portfolio": {
+    "host": "agentic-portfolio-ten",
+    "domain": ".vercel.app",
+    "note": "Next.js 16 · React 19 · WebGL"
+  },
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "color": "6366F1",
+      "logo": "",
+      "url": "",
+      "handle": ""
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "color": "0891B2",
+      "logo": "vercel",
+      "url": "https://agentic-portfolio-ten.vercel.app",
+      "handle": "agentic-portfolio-ten.vercel.app"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "color": "7C3AED",
+      "logo": "github",
+      "url": "https://github.com/gauravbhoi-design",
+      "handle": "gauravbhoi-design"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "Agentic_Portfolio",
+      "description": "A portfolio that shows an AI agent working live in the UI, with a WebGL field behind it.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "agentic_chatbot",
+      "description": "A BI agent that answers business questions from live Monday.com boards.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    }
+  ],
+  "tools": []
+}
